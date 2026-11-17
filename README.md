@@ -189,15 +189,3 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 4. Add tests if applicable
 5. Submit a pull request
 
-## Citation
-
-If you use this pipeline in your research, please cite:
-
-```bibtex
-@software{medical_image_captioning_pipeline,
-  title={Medical Image Captioning Pipeline with RAG},
-  author={Your Name},
-  year={2024},
-  url={https://github.com/your-repo/experiments-clef2025}
-}
-```
